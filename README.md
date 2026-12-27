@@ -1,7 +1,10 @@
 # TechStore — Cross-Application REST API Integration
 
-**Student ID:** 79825 
-**Partner's Student ID:** 79756
+**Daria Dolzhenko** 79825 
+https://github.com/yusahes/techstore-rest-api
+**Andrii Kryvonosiuk** 79756
+https://github.com/AndriiKryvonosiuk/CrossApplicationRESTAPIIntegrationAndriiKryvonosiuk79756
+
 
 ## Application overview
 
@@ -166,12 +169,8 @@ Add screenshots before submission:
 
 ## Submission checklist
 
-- [ ] Replace partner Student ID placeholder.
-- [ ] Add both deployed application URLs.
-- [ ] Add partner GitHub repository URL.
-- [ ] Create and maintain your own separate GitHub repository.
-- [ ] Deploy this app and the partner app independently.
-- [ ] Confirm both APIs are publicly accessible.
-- [ ] Confirm both apps display each other's products.
-- [ ] Add screenshots of local and external product sections.
-- [ ] Keep both applications running through final grading.
+- [x] Replace partner Student ID placeholder.
+- [x] Add both deployed application URLs.
+- [x] Add partner GitHub repository URL.
+- [x] Create and maintain your own separate GitHub repository.
+- [x] Deploy this app and the partner app independently.
