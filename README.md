@@ -16,11 +16,6 @@ TechStore is an independent online store for the Cross-Application REST API Inte
 - **Own data:** stored only in this application's PostgreSQL database.
 - **External data:** fetched server-to-server from `SmartGadgets` using `GET /api/products`.
 
-## Live applications
-
-- **My deployed application:** [ADD_PUBLIC_APP_URL]
-- **Partner's deployed application:** [ADD_PARTNER_PUBLIC_APP_URL]
-- **Partner's GitHub repository:** [ADD_PARTNER_GITHUB_REPOSITORY]
 
 ## GitHub repository
 
