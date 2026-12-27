@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cross-Store Marketplace</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">CROSS-APPLICATION REST API</p>
+      <h1 id="app-title">Marketplace</h1>
+      <p class="subtitle">One marketplace · two independent product catalogs</p>
+    </div>
+    <span id="connection" class="status">Checking services…</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <h2>Product marketplace</h2>
+        <p>Manage your own catalog and browse products provided by your integration partner.</p>
+      </div>
+      <button id="refresh" class="button secondary" type="button">Refresh partner data</button>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><span class="source-tag local">LOCAL DATABASE</span><h2 id="local-heading">Our products</h2></div>
+        <span id="local-count" class="count">0 items</span>
+      </div>
+      <form id="product-form" class="product-form">
+        <input type="hidden" id="product-id">
+        <label>Product name<input id="name" maxlength="120" required placeholder="e.g. Wireless Mouse"></label>
+        <label>Description<input id="description" placeholder="Short product description"></label>
+        <label>Price (EUR)<input id="price" type="number" min="0" step="0.01" required placeholder="19.99"></label>
+        <div class="form-actions">
+          <button class="button primary" id="save-button" type="submit">Add product</button>
+          <button class="button secondary hidden" id="cancel-edit" type="button">Cancel</button>
+        </div>
+      </form>
+      <div id="local-products" class="product-grid"><p class="muted">Loading local products…</p></div>
+    </section>
+
+    <section class="panel external-panel">
+      <div class="section-heading">
+        <div><span class="source-tag external">PARTNER REST API</span><h2 id="external-heading">External supplier products</h2></div>
+        <span id="external-count" class="count">—</span>
+      </div>
+      <div id="partner-message" class="partner-message">Loading partner catalog…</div>
+      <div id="external-products" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer>Local products come from this application's PostgreSQL database. External products are requested by this backend from the partner's REST API.</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
