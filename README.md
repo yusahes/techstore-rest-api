@@ -1,7 +1,7 @@
 # TechStore — Cross-Application REST API Integration
 
 **Student ID:** 79825 
-**Partner's Student ID:** [79756]
+**Partner's Student ID:** 79756
 
 ## Application overview
 
